@@ -1,0 +1,42 @@
+{
+  "name": "pr-link-task-test",
+  "version": "1.0.0",
+  "description": "A production-ready HTML, CSS, and JavaScript project",
+  "main": "src/js/main.js",
+  "scripts": {
+    "start": "npx live-server src",
+    "build": "npm run build:css && npm run build:js",
+    "build:css": "npx postcss src/css/main.css -o dist/css/main.min.css --use cssnano",
+    "build:js": "npx terser src/js/main.js -o dist/js/main.min.js --compress --mangle",
+    "lint": "npm run lint:js && npm run lint:css",
+    "lint:js": "npx eslint src/js/**/*.js",
+    "lint:css": "npx stylelint src/css/**/*.css",
+    "format": "npx prettier --write \"src/**/*.{html,css,js}\"",
+    "format:check": "npx prettier --check \"src/**/*.{html,css,js}\"",
+    "test": "echo \"No tests specified yet\" && exit 0"
+  },
+  "keywords": [
+    "html",
+    "css",
+    "javascript",
+    "frontend"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "eslint": "^8.50.0",
+    "stylelint": "^15.10.0",
+    "stylelint-config-standard": "^34.0.0",
+    "prettier": "^3.0.3",
+    "postcss": "^8.4.31",
+    "postcss-cli": "^10.1.0",
+    "cssnano": "^6.0.1",
+    "terser": "^5.20.0",
+    "live-server": "^1.2.2"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta
+      name="description"
+      content="Pr-Link-task-test - A production-ready HTML, CSS, and JavaScript project"
+    />
+    <meta name="author" content="Your Name" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Pr-Link-task-test" />
+    <meta
+      property="og:description"
+      content="A production-ready HTML, CSS, and JavaScript project"
+    />
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Pr-Link-task-test" />
+    <meta
+      name="twitter:description"
+      content="A production-ready HTML, CSS, and JavaScript project"
+    />
+    
+    <title>Pr-Link-task-test</title>
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/main.css" />
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="container">
+        <nav class="nav">
+          <div class="logo">
+            <h1>Pr-Link-task-test</h1>
+          </div>
+          <ul class="nav-list">
+            <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+            <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+            <li class="nav-item"><a href="#features" class="nav-link">Features</a></li>
+            <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+          <button class="mobile-menu-toggle" aria-label="Toggle mobile menu">
+            <span class="hamburger"></span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+      <!-- Hero Section -->
+      <section id="home" class="hero">
+        <div class="container">
+          <div class="hero-content">
+            <h2 class="hero-title">Welcome to Pr-Link-task-test</h2>
+            <p class="hero-description">
+              A production-ready boilerplate built with HTML, CSS, and JavaScript
+            </p>
+            <button class="btn btn-primary" id="cta-button">Get Started</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features Section -->
+      <section id="features" class="features">
+        <div class="container">
+          <h2 class="section-title">Features</h2>
+          <div class="features-grid">
+            <div class="feature-card">
+              <div class="feature-icon">⚡</div>
+              <h3 class="feature-title">Fast Performance</h3>
+              <p class="feature-description">
+                Optimized for speed and performance with minimal dependencies
+              </p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">📱</div>
+              <h3 class="feature-title">Responsive Design</h3>
+              <p class="feature-description">
+                Mobile-first approach ensuring great experience on all devices
+              </p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">♿</div>
+              <h3 class="feature-title">Accessible</h3>
+              <p class="feature-description">
+                Built with accessibility in mind following WCAG guidelines
+              </p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">🎨</div>
+              <h3 class="feature-title">Modern Design</h3>
+              <p class="feature-description">
+                Clean and modern UI with CSS custom properties
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Counter Demo Section -->
+      <section id="about" class="counter-section">
+        <div class="container">
+          <h2 class="section-title">Interactive Demo</h2>
+          <div class="counter-card">
+            <p class="counter-label">Counter Value:</p>
+            <div class="counter-display" id="counter">0</div>
+            <div class="counter-controls">
+              <button class="btn btn-secondary" id="decrement">-</button>
+              <button class="btn btn-secondary" id="reset">Reset</button>
+              <button class="btn btn-secondary" id="increment">+</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="contact">
+        <div class="container">
+          <h2 class="section-title">Get In Touch</h2>
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <label for="name" class="form-label">Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                class="form-input"
+                required
+                aria-required="true"
+              />
+            </div>
+            <div class="form-group">
+              <label for="email" class="form-label">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="form-input"
+                required
+                aria-required="true"
+              />
+            </div>
+            <div class="form-group">
+              <label for="message" class="form-label">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                class="form-input"
+                rows="5"
+                required
+                aria-required="true"
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p class="footer-text">
+          &copy; 2024 Pr-Link-task-test. All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/utils/helpers.js"></script>
+    <script src="js/components/counter.js"></script>
+    <script src="js/components/form.js"></script>
+    <script src="js/components/navigation.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
